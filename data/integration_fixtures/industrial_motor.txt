@@ -1,0 +1,11 @@
+Atlas Industrial Electric Motor M500
+
+Product Name: Electric Motor M500
+Manufacturer: Atlas Industrial
+Model: M500
+Category: Electric Motor
+
+Power: 5 kW
+Speed: 1450 RPM
+Voltage: 415 V
+Material: Cast Iron

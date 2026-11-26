@@ -1,0 +1,23 @@
+{
+    "product_name": "Hydraulic Pump X200",
+    "manufacturer": "Atlas Industrial",
+    "model": "X200",
+    "category": "Hydraulic Pump",
+    "sources": [
+        {
+            "attribute": "pressure",
+            "value": "250 bar",
+            "authority": "manufacturer_technical"
+        },
+        {
+            "attribute": "pressure",
+            "value": "25 MPa",
+            "authority": "official_catalog"
+        },
+        {
+            "attribute": "pressure",
+            "value": "200 bar",
+            "authority": "distributor"
+        }
+    ]
+}

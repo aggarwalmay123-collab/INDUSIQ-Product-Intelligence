@@ -1,0 +1,5 @@
+product_name,manufacturer,model,category,pressure,flow_rate,rpm,material
+Hydraulic Pump X200,Atlas Industrial,X200,Hydraulic Pump,250 bar,80 L/min,1800,Cast Iron
+Hydraulic Pump X300,Atlas Industrial,X300,Hydraulic Pump,300 bar,100 L/min,1800,Cast Iron
+Industrial Bearing B6204,Atlas Industrial,B6204,Bearing,,,12000,Steel
+Pressure Valve V100,Atlas Industrial,V100,Pressure Valve,200 bar,,,Stainless Steel

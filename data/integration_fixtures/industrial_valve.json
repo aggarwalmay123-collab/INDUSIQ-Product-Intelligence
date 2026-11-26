@@ -1,0 +1,12 @@
+{
+  "products": [
+    {
+      "product_name": "Pressure Valve V100",
+      "manufacturer": "Atlas Industrial",
+      "model": "V100",
+      "category": "Pressure Valve",
+      "pressure": "200 bar",
+      "material": "Stainless Steel"
+    }
+  ]
+}
