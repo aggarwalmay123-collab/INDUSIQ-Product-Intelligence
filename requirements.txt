@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+ollama
+pydantic>=2.0.0
+pymupdf
+pandas
+requests
+python-docx
+openpyxl
+reportlab
+Pillow
+beautifulsoup4
+pytest
